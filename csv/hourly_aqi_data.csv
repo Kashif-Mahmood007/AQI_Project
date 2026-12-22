@@ -3322,3 +3322,4 @@ timestamp,city,dominentpol,temperature,humidity,pm1,pm10,pm25,aqi
 2026-12-21 06:41:25,"NED University, Karachi",pm25,23.5,33,68,38,97,97
 2026-12-21 12:48:29,"NED University, Karachi",pm25,26.5,34,98,58,153,153
 2026-12-21 23:19:37,"NED University, Karachi",pm25,23.4,29,104,59,154,154
+2026-12-22 06:00:42,"NED University, Karachi",pm25,21.5,34,85,51,126,126
